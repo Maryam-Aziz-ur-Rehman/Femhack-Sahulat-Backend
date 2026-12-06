@@ -1,0 +1,327 @@
+[
+ {
+  "name": "Ustad Tariq Mehmood",
+  "nameUr": "استاد طارق محمود",
+  "category": "plumbing",
+  "specialty": "Master Sanitary & Pipeline Specialist",
+  "specialtyUr": "ماہر پلمبنگ اور واٹر ٹینک سسٹم",
+  "city": "Lahore",
+  "area": "DHA Phase 5 & Gulberg",
+  "pricePkr": 1500,
+  "visitFeePkr": 500,
+  "rating": 4.9,
+  "reviewCount": 184,
+  "completedJobs": 642,
+  "experienceYears": 14,
+  "verified": true,
+  "verificationStatus": "approved",
+  "cnicMasked": "35202-****891-3",
+  "photoUrl": "/src/assets/images/provider_plumber_1796538611909.jpg",
+  "showcaseImageUrl": "/src/assets/images/service_home_showcase_1796538613518.jpg",
+  "bio": "14 years of hands-on residential plumbing expertise across DHA, Gulberg, and Model Town. Specialized in concealed pipe leak detection, motor pump installation, and brass fitting upgrades.",
+  "bioUr": "ڈی ایچ اے، گلبرگ اور ماڈل ٹاؤن میں 14 سال کا تجربہ۔ انڈر گراؤنڈ لیکج، واٹر موٹر اور باتھ روم فٹنگ کے ماہر۔",
+  "highlights": [
+   "CNIC & Police Verified Technician",
+   "90-Day Leak-Free Workmanship Guarantee",
+   "Pressure Gauge & Thermal Leak Testing"
+  ],
+  "highlightsUr": [
+   "شناختی کارڈ اور پولیس تصدیق شدہ",
+   "90 دن کی کام کی مکمل گارنٹی",
+   "جدید پریشر گیج سے لیکج ٹیسٹنگ"
+  ],
+  "reviews": [
+   {
+    "authorName": "Sanaullah Khan",
+    "authorArea": "DHA Phase 5, Lahore",
+    "rating": 5,
+    "date": "18 Nov 2026",
+    "comment": "Fixed our underground bathroom leakage cleanly without breaking unnecessary tiles. Arrived right at 11 AM.",
+    "commentUr": "بغیر ٹائلیں توڑے انڈر گراؤنڈ لیکج بالکل ٹھیک کر دی۔ وقت کے پابند ہیں۔",
+    "serviceTitle": "Concealed Pipe Leak Repair"
+   },
+   {
+    "authorName": "Farah Jabeen",
+    "authorArea": "Gulberg III, Lahore",
+    "rating": 5,
+    "date": "04 Nov 2026",
+    "comment": "Replaced our rooftop water pump motor and pressure valve within an hour. Honest rates and clean tools.",
+    "commentUr": "چھت کی موٹر اور پریشر والو ایک گھنٹے میں تبدیل کر دیا۔ مناسب ریٹ۔",
+    "serviceTitle": "Water Motor Replacement"
+   }
+  ]
+ },
+ {
+  "name": "Hammad Raza Kazmi",
+  "nameUr": "حماد رضا کاظمی",
+  "category": "electrical",
+  "specialty": "UPS, Solar Hybrid & Main DB Specialist",
+  "specialtyUr": "یو پی ایس، سولر اور وائرنگ ماہر",
+  "city": "Karachi",
+  "area": "Clifton & DHA Phase 6",
+  "pricePkr": 1800,
+  "visitFeePkr": 600,
+  "rating": 4.8,
+  "reviewCount": 142,
+  "completedJobs": 518,
+  "experienceYears": 9,
+  "verified": true,
+  "verificationStatus": "approved",
+  "cnicMasked": "42301-****412-5",
+  "photoUrl": "/src/assets/images/provider_electrician_1796538612719.jpg",
+  "showcaseImageUrl": "/src/assets/images/service_home_showcase_1796538613518.jpg",
+  "bio": "Certified electrical technician specializing in inverter/UPS changeover wiring, breaker panel load balancing, earthing audits, and zero-flicker LED installations for Karachi homes.",
+  "bioUr": "کراچی کے گھروں کے لیے یو پی ایس، سولر چینج اوور، بریکر باکس لوڈ بیلنسنگ اور ارتھنگ کے ماہر۔",
+  "highlights": [
+   "PEC Certified Electrical Safety",
+   "Fluke Digital Diagnostic Tools",
+   "Clean Concealed Conduit Routing"
+  ],
+  "highlightsUr": [
+   "الیکٹریکل سیفٹی سرٹیفائیڈ",
+   "ڈیجیٹل میٹر سے فالٹ چیکنگ",
+   "صاف اور محفوظ وائرنگ"
+  ],
+  "reviews": [
+   {
+    "authorName": "Zeeshan Merchant",
+    "authorArea": "Clifton Block 4, Karachi",
+    "rating": 5,
+    "date": "22 Nov 2026",
+    "comment": "Resolved frequent tripping on our AC circuit and balanced the 3-phase DB neatly. Very methodical.",
+    "commentUr": "اے سی سرکٹ بار بار ٹرپ ہونے کا مسئلہ مکمل حل کر دیا۔",
+    "serviceTitle": "3-Phase DB Balancing"
+   }
+  ]
+ },
+ {
+  "name": "Dr. Hira Mansoor",
+  "nameUr": "ڈاکٹر حرا منصور",
+  "category": "doctor",
+  "specialty": "General Physician · Home Visit Care",
+  "specialtyUr": "جنرل فزیشن · ہوم وزٹ ڈاکٹر",
+  "city": "Islamabad",
+  "area": "F-7, F-10 & E-11",
+  "pricePkr": 3500,
+  "visitFeePkr": 1000,
+  "rating": 5,
+  "reviewCount": 96,
+  "completedJobs": 310,
+  "experienceYears": 11,
+  "verified": true,
+  "verificationStatus": "approved",
+  "cnicMasked": "61101-****229-8",
+  "photoUrl": "/src/assets/images/provider_doctor_1796538613235.jpg",
+  "showcaseImageUrl": "/src/assets/images/service_home_showcase_1796538613518.jpg",
+  "bio": "PMDC registered Family Physician providing thorough home medical consultations for seniors, fever management, blood pressure checks, and post-hospital recovery care across Islamabad.",
+  "bioUr": "پی ایم ڈی سی رجسٹرڈ فیملی فزیشن۔ بزرگوں کی دیکھ بھال، بلڈ پریشر اور گھر پر مکمل طبی معائنہ۔",
+  "highlights": [
+   "PMDC Verified Medical License",
+   "45-Minute Unhurried Home Consultation",
+   "Digital Prescription & Follow-up Plan"
+  ],
+  "highlightsUr": [
+   "پی ایم ڈی سی تصدیق شدہ ڈاکٹر",
+   "گھر پر تسلی بخش طبی معائنہ",
+   "مکمل نسخہ اور فالو اپ رہنمائی"
+  ],
+  "reviews": [
+   {
+    "authorName": "Amna Tariq",
+    "authorArea": "F-10/3, Islamabad",
+    "rating": 5,
+    "date": "25 Nov 2026",
+    "comment": "Booked Dr. Hira for my elderly father. Extremely gentle, patient, and explained every medication clearly.",
+    "commentUr": "والد صاحب کے معائنے کے لیے بلایا۔ نہایت شفیق اور تفصیل سے علاج سمجھایا۔",
+    "serviceTitle": "Senior Home Consultation"
+   }
+  ]
+ },
+ {
+  "name": "Khalid Mehmood Bhatti",
+  "nameUr": "خالد محمود بھٹی",
+  "category": "ac",
+  "specialty": "Inverter AC Master & Gas Refill Expert",
+  "specialtyUr": "انورٹر اے سی سروس اور گیس چارجنگ",
+  "city": "Lahore",
+  "area": "Johar Town & Bahria Town",
+  "pricePkr": 2200,
+  "visitFeePkr": 700,
+  "rating": 4.9,
+  "reviewCount": 215,
+  "completedJobs": 790,
+  "experienceYears": 16,
+  "verified": true,
+  "verificationStatus": "approved",
+  "cnicMasked": "35201-****607-1",
+  "photoUrl": "/src/assets/images/provider_ac_tech_1796538613282.jpg",
+  "showcaseImageUrl": "/src/assets/images/service_home_showcase_1796538613518.jpg",
+  "bio": "Specialist in Gree, Dawlance, Haier, and Kenwood DC Inverter split ACs. Performs chemical pressure wash with waterproof jacket bag so walls stay spotless.",
+  "bioUr": "گری، ڈالنس اور ہائیر ڈی سی انورٹر اے سی کے ماہر۔ واٹر پروف جیکٹ کے ساتھ بغیر گند پھیلائے ماسٹر سروس۔",
+  "highlights": [
+   "Genuine R-410A / R-32 Refrigerant",
+   "Mess-Free Waterproof Wash Bag",
+   "PCB Sensor & Compressor Diagnostics"
+  ],
+  "highlightsUr": [
+   "اصلی آر 410 اور آر 32 گیس",
+   "واٹر پروف کور کے ساتھ صاف دھلائی",
+   "انورٹر پی سی بی مکمل چیک اپ"
+  ],
+  "reviews": [
+   {
+    "authorName": "Usman Qureshi",
+    "authorArea": "Johar Town, Lahore",
+    "rating": 5,
+    "date": "12 Nov 2026",
+    "comment": "Cleaned two 1.5 ton inverter ACs without spilling a single drop on our curtains. Cooling improved immediately.",
+    "commentUr": "بغیر کسی گندگی کے دونوں انورٹر اے سی سروس کیے، کولنگ زبردست ہو گئی۔",
+    "serviceTitle": "Inverter Master Jet Wash"
+   }
+  ]
+ },
+ {
+  "name": "Zainab Home Care Crew",
+  "nameUr": "زینب ہوم کیئر ٹیم",
+  "category": "cleaning",
+  "specialty": "Deep Villa, Sofa & Kitchen Degreasing",
+  "specialtyUr": "گھر، صوفہ اور کچن ڈیپ کلیننگ",
+  "city": "Islamabad",
+  "area": "Bahria Enclave & Chak Shahzad",
+  "pricePkr": 3200,
+  "visitFeePkr": 0,
+  "rating": 4.8,
+  "reviewCount": 78,
+  "completedJobs": 264,
+  "experienceYears": 7,
+  "verified": true,
+  "verificationStatus": "approved",
+  "cnicMasked": "61101-****918-2",
+  "showcaseImageUrl": "/src/assets/images/service_home_showcase_1796538613518.jpg",
+  "bio": "Supervised 2-person vetted residential deep-cleaning team using eco-safe detergents, steam extraction for sofas/carpets, and non-abrasive marble floor polish.",
+  "bioUr": "مکمل تربیت یافتہ دو افراد پر مشتمل ٹیم۔ صوفہ، قالین اور ماربل فرش کی جدید مشینوں سے صفائی۔",
+  "highlights": [
+   "Female-Supervised Household Crew",
+   "Industrial Steam & Vacuum Extraction",
+   "Non-Toxic Imported Cleaning Agents"
+  ],
+  "highlightsUr": [
+   "خواتین کی نگرانی میں گھریلو صفائی",
+   "اسٹیم مشین سے صوفہ اور کارپٹ کلیننگ",
+   "محفوظ اور معیاری صفائی کے کیمیکلز"
+  ],
+  "reviews": [
+   {
+    "authorName": "Mehwish Hayat",
+    "authorArea": "G-11/2, Islamabad",
+    "rating": 5,
+    "date": "09 Nov 2026",
+    "comment": "Our kitchen tiles and 7-seater velvet sofa look brand new. Very respectful and punctual crew.",
+    "commentUr": "کچن اور صوفہ بالکل نئے جیسے ہو گئے۔ ٹیم بہت شائستہ اور وقت کی پابند تھی۔",
+    "serviceTitle": "Sofa & Kitchen Deep Clean"
+   }
+  ]
+ },
+ {
+  "name": "Prof. Salman Siddique",
+  "nameUr": "پروفیسر سلمان صدیق",
+  "category": "tutoring",
+  "specialty": "O/A Levels Math, Physics & FSC Home Tutor",
+  "specialtyUr": "او/اے لیول اور ایف ایس سی ہوم ٹیوٹر",
+  "city": "Rawalpindi",
+  "area": "Bahria Phase 7 & Chaklala Scheme III",
+  "pricePkr": 2500,
+  "visitFeePkr": 0,
+  "rating": 4.9,
+  "reviewCount": 64,
+  "completedJobs": 410,
+  "experienceYears": 12,
+  "verified": true,
+  "verificationStatus": "approved",
+  "cnicMasked": "37405-****334-7",
+  "showcaseImageUrl": "/src/assets/images/service_home_showcase_1796538613518.jpg",
+  "bio": "M.Phil Physics educator with 12 years of home & hybrid tutoring experience for Cambridge O/A Levels and FBISE students. Weekly past-paper drills and parent progress notes.",
+  "bioUr": "ایم فل فزکس۔ کیمبرج او/اے لیول اور ایف ایس سی طلباء کے لیے گھر پر خصوصی ٹیوشن اور ہفتہ وار ٹیسٹ۔",
+  "highlights": [
+   "HEC Verified M.Phil Degree",
+   "Past Paper & Marking Scheme Drills",
+   "Bi-Weekly Parent Progress Summary"
+  ],
+  "highlightsUr": [
+   "ایچ ای سی تصدیق شدہ ڈگری",
+   "پاسٹ پیپرز کی خصوصی تیاری",
+   "والدین کے لیے باقاعدہ تعلیمی رپورٹ"
+  ],
+  "reviews": [
+   {
+    "authorName": "Brig. (R) Farooq",
+    "authorArea": "Chaklala Scheme III, Rawalpindi",
+    "rating": 5,
+    "date": "19 Nov 2026",
+    "comment": "My son went from a C to an A* mock grade in O-Level Physics within two months of Sir Salman’s coaching.",
+    "commentUr": "دو ماہ میں بیٹے کی فزکس کی تیاری بہترین ہو گئی اور موک امتحان میں اے اسٹار آیا۔",
+    "serviceTitle": "O-Level Physics Intensive"
+   }
+  ]
+ },
+ {
+  "name": "Rashid Ali Plumber",
+  "nameUr": "راشد علی پلمبر",
+  "category": "plumbing",
+  "specialty": "Geyser & Tank Cleaning Specialist",
+  "specialtyUr": "گیزر مرمت اور ٹینکی صفائی ماہر",
+  "city": "Rawalpindi",
+  "area": "Satellite Town & Saddar",
+  "pricePkr": 1300,
+  "visitFeePkr": 400,
+  "rating": 4.5,
+  "reviewCount": 19,
+  "completedJobs": 48,
+  "experienceYears": 6,
+  "verified": false,
+  "verificationStatus": "pending",
+  "cnicMasked": "37405-****771-9",
+  "showcaseImageUrl": "/src/assets/images/service_home_showcase_1796538613518.jpg",
+  "bio": "Instant gas and electric geyser servicing, thermostat replacement, and overhead water tank sanitization.",
+  "bioUr": "گیس اور الیکٹرک گیزر کی مرمت اور پانی کی ٹینکی کی مکمل صفائی۔",
+  "highlights": [
+   "CNIC Submitted for Review",
+   "Gas & Dual-Element Geyser Repair"
+  ],
+  "highlightsUr": [
+   "شناختی کارڈ تصدیق کے مراحل میں",
+   "گیس اور الیکٹرک گیزر سروس"
+  ],
+  "reviews": []
+ },
+ {
+  "name": "Noman Electrics & Solar",
+  "nameUr": "نعمان الیکٹرکس اینڈ سولر",
+  "category": "electrical",
+  "specialty": "Solar Inverter & Earthing Installer",
+  "specialtyUr": "سولر انورٹر اور ارتھنگ ماہر",
+  "city": "Multan",
+  "area": "Model Town & Cantt",
+  "pricePkr": 1600,
+  "visitFeePkr": 500,
+  "rating": 4.6,
+  "reviewCount": 27,
+  "completedJobs": 85,
+  "experienceYears": 8,
+  "verified": false,
+  "verificationStatus": "pending",
+  "cnicMasked": "36302-****512-1",
+  "showcaseImageUrl": "/src/assets/images/service_home_showcase_1796538613518.jpg",
+  "bio": "Dedicated residential electrician and solar net-metering technician serving Multan Cantt and Model Town.",
+  "bioUr": "ملتان کینٹ اور ماڈل ٹاؤن میں سولر انورٹر اور گھریلو وائرنگ کی خدمات۔",
+  "highlights": [
+   "Awaiting Admin CNIC Approval",
+   "5kW–15kW Hybrid Inverter Setup"
+  ],
+  "highlightsUr": [
+   "ایڈمن کی تصدیق کے منتظر",
+   "ہائبرڈ سولر انورٹر سیٹ اپ"
+  ],
+  "reviews": []
+ }
+]
