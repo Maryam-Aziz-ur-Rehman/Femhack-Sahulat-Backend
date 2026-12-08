@@ -22,12 +22,11 @@ const providers = require('./data/providers.json');
   const demo = [
     { name: 'Bilal Ahmed', email: 'bilal@sahulat.pk', phone: '+92 300 4128934', role: 'customer', city: 'Lahore' },
     { name: 'Ustad Tariq Mehmood', email: 'tariq@sahulat.pk', phone: '+92 321 8451902', role: 'provider', city: 'Lahore', providerId: String(first._id) },
-    { name: 'Ayesha Siddiqui', email: 'admin@sahulat.pk', phone: '+92 333 5510022', role: 'admin', city: 'Islamabad' },
   ];
   for (const d of demo) {
     const u = await User.findOneAndUpdate({ email: d.email }, { ...d, password: hash }, { upsert: true, new: true, setDefaultsOnInsert: true });
     if (d.role === 'provider') await Provider.findByIdAndUpdate(first._id, { userId: String(u._id) });
   }
-  console.log('Demo logins (password: demo1234): bilal@sahulat.pk | tariq@sahulat.pk | admin@sahulat.pk');
+  console.log('Admin is created automatically from ADMIN_* in .env. Demo logins (password: demo1234): bilal@sahulat.pk | tariq@sahulat.pk');
   await mongoose.disconnect();
 })().catch((e) => { console.error(e); process.exit(1); });

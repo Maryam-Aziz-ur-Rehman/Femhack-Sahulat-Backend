@@ -1,8 +1,8 @@
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 
-const sign = (user) =>
-  jwt.sign({ id: String(user._id) }, process.env.JWT_SECRET, { expiresIn: process.env.JWT_EXPIRES_IN || '7d' });
+const sign = (user, exp) =>
+  jwt.sign({ id: String(user._id) }, process.env.JWT_SECRET, { expiresIn: exp || process.env.JWT_EXPIRES_IN || '7d' });
 
 async function load(req) {
   const h = req.headers.authorization || '';

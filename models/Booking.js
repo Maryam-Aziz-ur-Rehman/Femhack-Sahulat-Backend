@@ -25,8 +25,10 @@ const schema = new mongoose.Schema(
     timeSlot: { type: String, enum: ['9:00 AM', '11:00 AM', '2:00 PM', '5:00 PM'], required: true },
     notes: { type: String, default: '' },
     pricePkr: Number,
-    status: { type: String, enum: [...STEPS, 'Cancelled'], default: 'Requested' },
+    status: { type: String, enum: [...STEPS, 'Cancelled', 'Rejected'], default: 'Requested' },
     timeline: [step],
+    rating: { type: Number, min: 1, max: 5, default: null },
+    ratingComment: { type: String, default: '' },
   },
   { timestamps: true, ...opts }
 );

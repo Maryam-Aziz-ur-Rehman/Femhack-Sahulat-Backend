@@ -52,6 +52,11 @@ router.patch('/:id/status', auth, async (req, res) => {
     if (!mine) return res.status(403).json({ message: 'You cannot cancel this booking.' });
     if (!['Requested', 'Accepted'].includes(b.status)) return res.status(400).json({ message: 'Only Requested or Accepted bookings can be cancelled.' });
     b.status = 'Cancelled';
+  } else if (status === 'Rejected') {
+    const owner = role === 'admin' || (role === 'provider' && b.providerId === req.user.providerId);
+    if (!owner) return res.status(403).json({ message: 'You cannot reject this booking.' });
+    if (b.status !== 'Requested') return res.status(400).json({ message: 'Only new (Requested) bookings can be rejected.' });
+    b.status = 'Rejected';
   } else {
     const owner = role === 'admin' || (role === 'provider' && b.providerId === req.user.providerId);
     if (!owner) return res.status(403).json({ message: 'You cannot update this booking.' });
@@ -61,6 +66,30 @@ router.patch('/:id/status', auth, async (req, res) => {
     b.timeline = timeline(status, b.timeline);
     if (status === 'Completed') await Provider.findByIdAndUpdate(b.providerId, { $inc: { completedJobs: 1 } });
   }
+  await b.save();
+  res.json(await listFor(req.user));
+});
+
+// POST /api/bookings/:id/review  { rating: 1-5, comment } -> customer rates a Completed booking once
+router.post('/:id/review', auth, requireRole('customer'), async (req, res) => {
+  const b = await Booking.findById(req.params.id).catch(() => null);
+  if (!b || b.customerId !== String(req.user._id)) return res.status(404).json({ message: 'Booking not found.' });
+  if (b.status !== 'Completed') return res.status(400).json({ message: 'You can rate only after the job is completed.' });
+  if (b.rating) return res.status(409).json({ message: 'You have already rated this booking.' });
+  const rating = Math.round(Number(req.body?.rating));
+  if (!(rating >= 1 && rating <= 5)) return res.status(400).json({ message: 'Rating must be between 1 and 5.' });
+  const comment = String(req.body?.comment || '').trim().slice(0, 500);
+
+  const p = await Provider.findById(b.providerId);
+  if (p) {
+    const total = p.reviewCount + 1;
+    p.rating = Math.round(((p.rating * p.reviewCount + rating) / total) * 10) / 10;
+    p.reviewCount = total;
+    p.reviews.unshift({ authorName: req.user.name, authorArea: b.area, rating, date: new Date().toISOString().slice(0, 10), comment, commentUr: comment, serviceTitle: b.serviceTitle });
+    await p.save();
+  }
+  b.rating = rating;
+  b.ratingComment = comment;
   await b.save();
   res.json(await listFor(req.user));
 });
